@@ -1,0 +1,81 @@
+{
+  "_doc": "KLICKS DIGITAL CARD — DESIGN SYSTEM V1.0 tokens. Master card: personal.html. Change values here (or in Admin > Settings > Design tokens) — components read only from this file.",
+  "card": {
+    "width": 360,
+    "radius": 12,
+    "shadow": "0 10px 30px rgba(0,0,0,.18)",
+    "minHeight": 640,
+    "mobileBreakpoint": 480,
+    "minScale": 0.85,
+    "contentWidthPct": 80,
+    "buttonsWidthPct": 90,
+    "maxDesktopWidth": 360,
+    "topMargin": 0,
+    "bottomMargin": 28,
+    "elementGap": 10,
+    "sectionGap": 16
+  },
+  "banner": { "height": 142 },
+  "avatar": { "size": 108, "border": 3, "borderColor": "#ffffff", "overlapPct": 50, "sideInsetPct": 10, "squareRadius": 14 },
+  "identity": { "line1Size": 13, "line1Weight": 800, "line2Size": 10, "line2Weight": 500, "maxCharsLine1": 32, "maxCharsLine2": 40, "lineHeight": 1.3 },
+  "description": { "size": 10, "lineHeight": 1.45, "maxLines": 2, "maxChars": 120 },
+  "buttons": {
+    "height": 32,
+    "radius": 20,
+    "gap": 10,
+    "fontSize": 12,
+    "fontWeight": 500,
+    "highlightWeight": 700,
+    "iconSize": 18,
+    "paddingX": 14,
+    "maxCharsWide": 24,
+    "maxCharsHalf": 11,
+    "maxCharsSquare": 18,
+    "squareMaxLines": 2,
+    "zoneRows": 7
+  },
+  "buttonLayouts": {
+    "_doc": "f = full width (2 cols x 1 row), h = half (1x1), s = square (1 col x 2 rows), b = big (2 cols x 2 rows). Every layout fills the same 2 x 7 grid.",
+    "01": { "slots": "f f f f f f f", "en": "7 horizontal", "es": "7 horizontales" },
+    "02": { "slots": "h h f f f f f f", "en": "8 · top split", "es": "8 · división superior" },
+    "03": { "slots": "f f f f f f h h", "en": "8 · bottom split", "es": "8 · división inferior" },
+    "04": { "slots": "f f s s f f f", "en": "7 · mixed", "es": "7 · mixto" },
+    "05": { "slots": "s s s s s s f", "en": "7 · grid", "es": "7 · cuadrícula" },
+    "06": { "slots": "b h h f f f f", "en": "7 · aesthetic", "es": "7 · estética" },
+    "07": { "slots": "f f s s s s f", "en": "7 · mixed grid", "es": "7 · cuadrícula mixta" },
+    "08": { "slots": "f s s s s h h f", "en": "8 · mixed grid", "es": "8 · cuadrícula mixta" },
+    "09": { "slots": "f f f f f f f", "editorial": true, "en": "7 · editorial list", "es": "7 · lista editorial" }
+  },
+  "buttonStyles": {
+    "solid": { "radius": 8, "fill": true, "en": "Solid", "es": "Sólido" },
+    "outline": { "radius": 20, "fill": false, "en": "Outline", "es": "Contorno" },
+    "capsule": { "radius": 20, "fill": true, "en": "Capsule", "es": "Cápsula" },
+    "rectangular": { "radius": 0, "fill": true, "en": "Rectangular", "es": "Rectangular" },
+    "editorial": { "radius": 0, "fill": false, "underline": true, "en": "Editorial", "es": "Editorial" }
+  },
+  "social": { "max": 6, "iconBox": 28, "iconSize": 16, "gap": 18, "headerSize": 11, "headerSpacing": 1, "headerMaxChars": 24 },
+  "footer": { "text": "Powered by Klicks Creatives UK", "url": "https://klickscreatives.co.uk", "size": 10, "weight": 700, "marginBottom": 28 },
+  "fonts": {
+    "allowed": ["DM Sans", "Inter", "Poppins", "Montserrat", "Lato", "Playfair Display", "Lora", "Space Grotesk"],
+    "default": "DM Sans",
+    "bannerDefault": "Inter"
+  },
+  "brand": {
+    "orange": "#ff4000",
+    "black": "#000000",
+    "lightGrey": "#b4b3b3",
+    "darkGrey": "#252525",
+    "white": "#ffffff"
+  },
+  "bannerPresets": {
+    "k1": "linear-gradient(135deg,#ff4000 0%,#ff7a45 100%)",
+    "k2": "linear-gradient(135deg,#000000 0%,#252525 100%)",
+    "k3": "linear-gradient(135deg,#252525 0%,#ff4000 140%)",
+    "k4": "radial-gradient(circle at 20% 20%,#ff400055 0,transparent 55%),linear-gradient(135deg,#252525,#000)",
+    "k5": "repeating-linear-gradient(45deg,#ff4000 0 14px,#ff5a24 14px 28px)",
+    "k6": "linear-gradient(135deg,#b4b3b3 0%,#ffffff 100%)"
+  },
+  "transitions": ["straight", "curve", "wave", "diagonal"],
+  "testViewports": [[375, 667], [390, 844], [360, 640], [320, 568]],
+  "limits": { "maxImageMB": 8, "minBannerPx": 720, "minAvatarPx": 216, "imageMaxEdgePx": 1600 }
+}

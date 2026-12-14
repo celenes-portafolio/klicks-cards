@@ -1,0 +1,20 @@
+# Supabase CLI config (only the parts that differ from defaults).
+project_id = "klicks-cards"
+
+# Public endpoints: called by the anonymous builder / edit link / Stripe.
+# They do their own checks (edit token, Stripe signature, server-side pricing).
+[functions.create-checkout]
+verify_jwt = false
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.edit-order]
+verify_jwt = false
+
+# Admin endpoints: Supabase verifies the JWT, then the function checks is_admin().
+[functions.publish-card]
+verify_jwt = true
+
+[functions.admin-tools]
+verify_jwt = true

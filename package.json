@@ -1,0 +1,10 @@
+{
+  "name": "klicks-cards",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node scripts/serve.mjs 8080",
+    "sync": "node scripts/sync-shared.mjs",
+    "sample": "node scripts/render-sample.mjs"
+  }
+}
